@@ -1,0 +1,367 @@
+/* @theme nh-theme */
+
+@import 'gaia';
+
+@font-face {
+  font-family: visuelt-regular;
+  src: url(https://neighbourhood.ie/fonts/visuelt-regular.eot);
+  src: url(https://neighbourhood.ie/fonts/visuelt-regular.eot?#iefix) format("embedded-opentype"),url(https://neighbourhood.ie/fonts/visuelt-regular.woff) format("woff"),url(https://neighbourhood.ie/fonts/visuelt-regular.woff2) format("woff2"),url(https://neighbourhood.ie/fonts/visuelt-regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap
+}
+
+@font-face {
+  font-family: visuelt-medium;
+  src: url(https://neighbourhood.ie/fonts/visuelt-medium.eot);
+  src: url(https://neighbourhood.ie/fonts/visuelt-medium.eot?#iefix) format("embedded-opentype"),url(https://neighbourhood.ie/fonts/visuelt-medium.woff) format("woff"),url(https://neighbourhood.ie/fonts/visuelt-medium.woff2) format("woff2"),url(https://neighbourhood.ie/fonts/visuelt-medium.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap
+}
+
+section {
+  padding-top: 50px;
+}
+
+section.challenge {
+  background: linear-gradient(to right, var(--color-coral) 0px, var(--color-coral) 20px, white 20px);
+}
+
+section.advice {
+  background: linear-gradient(to right, #96DB62 0px, #96DB62 20px, white 20px);
+}
+
+section.verticallySpaced {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.verticallyStart {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+section.verticallyEnd {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+section.invisibleFragments li {
+  list-style-type: none;
+  margin-inline-start: -40px;
+}
+
+section.photoFooter footer {
+  /* color: var(--color-neutral-90);
+  background: rgba(255,255,255,0.75); */
+  /* margin-right: 1.75rem; */
+  color: white;
+  background: rgba(0,0,0,0.75);
+  margin-right: 0;
+  display: inline-block;
+  width: auto;
+  place-self: end;
+  a {
+    color: white;
+  }
+}
+
+section strong {
+  /* text-decoration: underline; */
+  /* font-family: visuelt trial; */
+  font-family: visuelt trial, visuelt-medium;
+  font-weight: 600;
+  /* color: red; */
+}
+
+h2, h3, h4, h5, h6 {
+  margin-block-end: 0.75em;
+}
+
+:root {
+  /* font-size: 32px; */
+  font-size: 34px;
+  --color-white: #ffffff;
+  --color-lemon: #f7f6a1;
+  --color-mint: #a0f9e4;
+  --color-coral: #eb6f5b;
+  --color-blue: #1411ec;
+  --color-rose: #fef5f1;
+  --color-neutral: #050427;
+  --color-neutral-90: #1e1d3c;
+  --color-neutral-80: #373652;
+  --color-neutral-70: #504f67;
+  --color-neutral-60: #69687d;
+  --color-neutral-50: #828193;
+  --color-neutral-40: #9b9ba9;
+  --color-neutral-30: #b4b3be;
+  font-family: visuelt-regular;
+  background: var(--color-white);
+  color: var(--color-neutral);
+}
+
+a {
+  color: var(--color-blue);
+}
+
+ul {
+  list-style-type: disc;
+}
+
+h1, h2, h3, h4 {
+  color: var(--color-blue);
+}
+
+/* h1 + ul, */
+h2 + ul,
+h3 + ul,
+h4 + ul,
+h5 + ul,
+h6 + ul,
+ul li > h1,
+ul li > h2,
+ul li > h3,
+ul li > h4,
+ul li > h5,
+ul li > h6 {
+  margin-top: 0;
+}
+
+/* h1:before {
+  content: "";
+  display: block;
+  margin-bottom: 1.5rem;
+  width: 3.75rem;
+  height: 0.25rem;
+  background-color: var(--color-neutral);
+} */
+
+header {
+  text-align: right;
+  margin-right: -18px;
+  background-image: url("data:image/svg+xml,%3Csvg id='neighbourhoodie-n' class='neighbourhoodie-n' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ctitle%3Eneighbourhoodie-n%3C/title%3E%3Cpath fill='%231411EC' d='M53.46,60,18.61,28.7V58.9H5.2V.31L7,0,41.39,31.06V1.1H54.8V59.76Z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 50px 50px; 
+  background-position: top 10px right 25px;
+}
+
+footer a {
+  color: white !important;
+}
+
+table {
+  width: 100%;
+  border: none;
+}
+thead tr th {
+  border: 10px solid var(--color-white);
+  background: var(--color-blue);
+}
+tbody tr td {
+  border: 10px solid var(--color-white);
+  background: none;
+}
+/* tbody tr:nth-child(odd) {
+  background: var(color-neutral-30);
+} */
+tbody tr:nth-child(even) {
+  background: var(--color-lemon);
+}
+
+footer {
+  color: var(--color-neutral-30);
+  margin-left: 1.75rem;
+}
+
+code {
+  background: var(--color-lemon);
+  color: var(--color-neutral);
+  font-weight: 600;
+}
+
+pre {
+  /* background: #282828 !important; */
+  border-radius: 5px;
+  background: var(--color-neutral);
+  background: #363639;
+
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+}
+
+pre > code {
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+  padding: 1em;
+}
+
+pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em;
+}
+
+code.hljs {
+  padding: 3px 5px;
+}
+
+.hljs {
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+  background: #282828;
+}
+
+.hljs::selection,
+.hljs ::selection {
+  background-color: #504945;
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+}
+
+
+/* purposely do not highlight these things */
+.hljs-formula,
+.hljs-params,
+.hljs-property
+{}
+
+/* base03 - #665c54 -  Comments, Invisibles, Line Highlighting */
+.hljs-comment {
+  /* color: #665c54; */
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+  color: #97979c;
+}
+
+/* base04 - #bdae93 -  Dark Foreground (Used for status bars) */
+.hljs-tag {
+  color: #bdae93;
+}
+
+/* base05 - #d5c4a1 -  Default Foreground, Caret, Delimiters, Operators */
+.hljs-subst,
+.hljs-punctuation{
+  /* color: #d5c4a1; */
+  color: var(--color-rose);
+}
+.hljs-operator {
+  color: var(--color-coral);
+}
+
+.hljs-operator {
+  opacity: 0.7;
+}
+
+/* base08 - Variables, XML Tags, Markup Link Text, Markup Lists, Diff Deleted */
+.hljs-bullet,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-selector-tag,
+.hljs-name,
+.hljs-deletion {
+  /* color: #fb4934; */
+  color: var(--color-coral);
+}
+
+/* base09 - Integers, Boolean, Constants, XML Attributes, Markup Link Url */
+.hljs-number,
+.hljs-link,
+/* .hljs-attr, */
+.hljs-variable.constant_,
+.hljs-symbol,
+.hljs-literal {
+  color: #fe8019;
+  color: var(--color-lemon);
+}
+
+/* base0A - Classes, Markup Bold, Search Text Background */
+.hljs-title,
+.hljs-class .hljs-title,
+.hljs-title.class_
+{
+  /* color: #fabd2f; */
+  color: var(--color-lemon);
+  color: var(--color-mint);
+  text-decoration: none;
+}
+
+.hljs-strong {
+  font-weight:bold;
+  /* color: #fabd2f; */
+  color: var(--color-lemon);
+}
+
+/* base0B - Strings, Inherited Class, Markup Code, Diff Inserted */
+.hljs-code,
+.hljs-addition,
+.hljs-title.class_.inherited__,
+.hljs-params,
+.hljs-string {
+  /* color: #d9f236; */
+  color: var(--color-lemon);
+}
+
+/* base0C - Support, Regular Expressions, Escape Characters, Markup Quotes */
+.hljs-built_in,
+.hljs-doctag, /* guessing */
+.hljs-quote,
+.hljs-keyword.hljs-atrule,
+.hljs-regexp {
+  color: #8ec07c;
+}
+
+/* base0D - Functions, Methods, Attribute IDs, Headings */
+.hljs-function .hljs-title,
+.hljs-attribute,
+.ruby .hljs-property,
+.hljs-title.function_,
+.hljs-section {
+  /* color: #83a598; */
+  color: var(--color-mint);
+}
+
+/* base0E - Keywords, Storage, Selector, Markup Italic, Diff Changed */
+.hljs-type,
+/* .hljs-selector-id, */
+/* .hljs-selector-class, */
+/* .hljs-selector-attr, */
+/* .hljs-selector-pseudo, */
+.hljs-template-tag,
+.diff .hljs-meta,
+.hljs-keyword {
+  color: #d3869b;
+  color: var(--color-coral);
+}
+.hljs-emphasis {
+  color: #d3869b;
+  color: var(--color-coral);
+  font-style: italic;
+}
+
+/* base0F - Deprecated, Opening/Closing Embedded Language Tags, e.g. <?php ?> */
+.hljs-meta,
+/*
+  prevent top level .keyword and .string scopes
+  from leaking into meta by accident
+*/
+.hljs-meta .hljs-keyword,
+.hljs-meta .hljs-string
+{
+  color: #d65d0e;
+}
+
+.hljs-meta .hljs-keyword,
+/* for v10 compatible themes */
+.hljs-meta-keyword {
+  font-weight: bold;
+}

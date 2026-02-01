@@ -1,9 +1,10 @@
-# Øredev 2025 Slides for: UI/UX Benefits and Trade-Offs of Local-First Apps
+# FOSDEM 2026 Slides for: Get to know local-first pioneers PouchDB & CouchDB
 
-- [Session Info](https://oredev.org/program/91fef3b5-2b5b-4642-9e3a-9b348c8df1ab)
+- [Session Info](https://fosdem.org/2026/schedule/event/SDHGJY-local-first-meet-pouchdb-couchdb/)
 - Speaker: Alex Feyerke
-- Track: Web
-- Room: CURIE
-- Time: Wed 05.11 13:55 — 14:35 pm → 40 min
+- Track: Local-First, sync engines, CRDTs
+- Room: K.3.201
+- Day: Sunday, 16:20
+- Room livestream: k3201
 
-The slides and speaker notes are hosted at [https://espy.github.io/oredev-2025/](https://espy.github.io/oredev-2025/).
+The slides and speaker notes are hosted at [https://espy.github.io/fosdem-2026/](https://espy.github.io/fosdem-2026/).
